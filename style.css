@@ -1,0 +1,448 @@
+html { scroll-behavior: smooth; }
+
+:root {
+    --roxo-escuro:#592DA1;
+    --roxo-escuro2:#391D66;
+    --lilas1:#7E3FE0;
+    --lilas2:#9b74da;
+    --roxo:#6F38CF;   
+    --preto: #202020;    
+    --fundo-da-aplicação: #f2f1f1; 
+    --fonte-principal:'Poppins', sans-serif;
+    --fonte-secundaria:'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--fonte-secundaria);
+    font-size: 18px;
+    background-color: #ffffff;
+    color: var(--preto);
+}
+
+section {
+    padding: 1em 10%
+}
+
+header {
+    padding: 1em 10%;
+    background-color: #202020;
+    color:#f2f1f1;
+
+}
+
+a {
+    color:#f2f1f1;
+}
+
+a:hover{
+    color: #7E3FE0;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 32px;
+    padding-bottom: 1em;
+    color: #202020;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.conteudo-home img {
+    width: 100%;
+}
+
+.conteudo-projetos p {
+    padding-bottom: 1em;
+}
+
+.projetos-lista {
+    width: 100%;
+}
+
+.projetos-lista li img {
+    width: 100%;
+}
+
+.projetos-lista img {
+  width: 300px;              /* controla o tamanho da imagem */
+  border-radius: 20px;       /* borda arredondada */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;           /* deixa o cursor de "mãozinha" */
+}
+
+/* Efeito ao passar o mouse */
+.projetos-lista img:hover {
+  transform: scale(1.05);    /* dá aquele zoom suave */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* sombra */
+}
+
+.home-titulo {
+    
+    text-align: center;
+    padding: 1em;
+}
+
+.cabecalho-lista {
+    display: none;
+}
+
+.projetos-lista {
+    display: flex;
+    justify-content: center; /* Centraliza */
+    gap: 3em;               /* Espaço entre as imagens */
+    list-style-type: none;
+    flex-wrap: wrap;        /* Caso depois você adicione mais projetos, eles quebram pra linha de baixo */
+}
+
+.conteudo-projetos{
+    text-align: center;
+    background-color: #9b74da;
+}
+
+
+.lista-habilidades {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.lista-habilidades li {
+    background-color: var(--lilas2);
+    padding: 1em;
+    border-radius: 1em;
+}
+
+.lista-habilidades li h3{
+    padding-top: 1em;
+    padding-bottom: .5em;
+}
+
+.conteudo-habilidades h2{
+    text-align: center;
+}
+
+@media screen and (min-width: 720px) {
+    .conteudo-home img {
+        width: 100%;
+    }
+}
+
+.cabecalho-lista {
+    display: flex;
+    gap: 2em;
+    list-style-type: none;
+}
+
+.cabecalho-lista li a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteudo-home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo-home img {
+    width: 520px;
+    height: 520px;
+}
+
+
+.projetos-lista li img {
+    height: 350px;
+    object-fit: cover;
+}
+
+.lista-habilidades {
+    flex-direction: row;
+}
+
+.lista-habilidades li{
+    height: 300px;
+    flex: 1;
+}
+
+.sobre-mim {
+    display: flex;
+    justify-content: center;
+    padding: 4em 10%;
+    background-color: #391D66;
+}
+
+.sobre-mim-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 3em;
+    max-width: 1300px;
+    width: 100%;
+}
+
+/* Foto menor, mais colada à esquerda */
+.foto-container {
+    flex-shrink: 0;
+    width: 280px;
+    height: 280px;
+    margin-left: 0; /* garante que gruda mais na esquerda */
+}
+
+/* Texto ocupa mais espaço */
+.sobre-mim-texto {
+    flex: 1;
+    max-width: 1000px; /* caixa maior pra leitura confortável */
+    text-align: left;
+    color: #f2f1f1;
+}
+
+.sobre-mim-foto {
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 50%; /* deixa em formato circular */
+    box-shadow: 0 5px 15px rgba(127, 11, 189, 0.2);
+}
+
+.sobre-mim-texto {
+    flex: 1;
+    text-align: left;
+    max-width: 800px;
+    text-align: justify;  /* deixa o texto alinhado como em uma caixa */
+}
+
+
+.sobre-mim-texto h2 {
+    font-size: 36px;
+    margin-bottom: .5em;
+    color: #9b74da;
+}
+
+.sobre-mim-texto p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.conteudo-formulario {
+    background-color: var(--roxo-escuro);
+
+}
+
+.formulario-container {
+    display: flex;
+    justify-content: center;
+    gap: 5em;
+    color: #ffffff;
+}
+
+form {
+    width: 30%;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: .5em;
+    font-weight: 500;
+    padding-top: 1em;
+}
+
+input,
+textarea {
+    padding: 1em 1em;
+    border: none;
+    border-radius: 14px;
+}
+
+textarea {
+    height: 200px;
+}
+
+button {
+    display: block;
+    background-color: var(--lilas2);
+    color: var(--fundo-da-aplicação);
+    font-weight: 500;
+    border: none;
+    padding: 1em 2em;
+    font-family: var(--fundo-da-aplicação);
+    border-radius: 14px;
+    margin-top: 2em;
+    width: 50%;
+}
+
+.conteudo-formulario h2{
+    color: #ffffff;
+}
+
+.lista-formulario {
+    list-style-type: none;
+}
+
+.lista-formulario li {
+    padding-top: 1em;
+}
+
+.info-titulo {
+    font-weight: 500;
+}
+
+.projetos-lista {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  padding: 3;
+  flex-wrap: wrap; /* quebra linha se tiver muitas imagens */
+}
+
+.projetos-lista li {
+  text-align: center;
+  max-width: 450px; /* controla largura de cada item */
+}
+
+.projetos-lista img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projetos-lista img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.projetos-lista h3 {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #222;
+}
+
+.projetos-lista p {
+  font-size: 14px;
+  color: #2a2a2a;
+  margin-top: 5px;
+}
+
+/* ========= RESPONSIVIDADE ========= */
+
+/* Telas até 1024px (tablets) */
+@media (max-width: 1024px) {
+  .conteudo-home {
+    flex-direction: column;
+    text-align: center;
+    gap: 2em;
+  }
+
+  .conteudo-home img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .sobre-mim-conteudo {
+    flex-direction: column;
+    text-align: center;
+    gap: 2em;
+  }
+
+  .sobre-mim-foto {
+    width: 250px;
+    height: 250px;
+  }
+
+  form {
+    width: 60%;
+  }
+
+  .formulario-container {
+    flex-direction: column;
+    gap: 2em;
+    align-items: center;
+    text-align: center;
+  }
+
+
+
+}
+
+/* Telas até 768px (celulares) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .cabecalho-lista {
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+  }
+
+  .conteudo-home img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .sobre-mim-texto {
+    text-align: justify;
+    font-size: 16px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* Telas até 480px (celulares menores) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  body {
+    font-size: 16px;
+  }
+
+  .projetos-lista {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projetos-lista li {
+    max-width: 90%;
+  }
+
+  .lista-habilidades {
+    flex-direction: column;
+  }
+
+  .lista-habilidades li {
+    height: auto;
+    padding: 1em;
+  }
+}
